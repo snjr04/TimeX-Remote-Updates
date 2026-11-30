@@ -1,0 +1,15 @@
+{
+  "Branch": "main",
+  "Schema": 1,
+  "Update": {
+    "Channel": "main",
+    "Sha256": "9A5A24A4717959C19533468450B7061AB9DDC8F33AD0BDC078FCB8BDCCBCEE11",
+    "PackageSha256": "DD5A4AF491229447DD903664C421E5E229F8BE65C4F30351BDA21E90904F029F",
+    "SizeBytes": 153756049,
+    "Version": "1.1.47",
+    "Available": true,
+    "DownloadUrl": "https://github.com/snjr04/TimeX-Remote-Updates/releases/download/main-v1.1.47/TimeX-Remote-win-x86.zip",
+    "PackageSizeBytes": 63667259
+  },
+  "Repository": "snjr04/TimeX-Remote-Updates"
+}
